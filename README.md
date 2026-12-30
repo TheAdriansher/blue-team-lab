@@ -60,7 +60,7 @@ blue-team-lab/
 | 04 | Credential Dumping — Windows | T1003 | 🟡 Media | 📍 Pendiente |
 | 05 | C2 Beacon con Metasploit | T1071.001 | 🔴 Alta | 📍 Pendiente |
 | 06 | Lateral Movement — SMB | T1021.002 | 🔴 Alta | 📍 Pendiente |
-| 07 | Persistence — Cron / Registry | T1053 | 🟡 Media | 📍 Pendiente |
+| 07 | Persistence — Cron / Registry | T1053 | 🟡 Media | 🔄 En progreso |
 | 08 | Data Exfiltration simulada | T1041 | 🔴 Alta | 📍 Pendiente |
 
 ---
