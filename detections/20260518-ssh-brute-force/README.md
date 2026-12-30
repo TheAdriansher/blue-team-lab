@@ -7,7 +7,7 @@
 | **Severidad** | Media |
 | **Herramienta atacante** | Hydra |
 | **Objetivo** | SSH service (target-lin) |
-| **Detectado por** | Wazuh rule 5763 |
+| **Detección esperada** | Wazuh rule 5763 |
 | **Estado** | 🔄 En progreso |
 
 ---
@@ -36,6 +36,16 @@ Ver [`attack.md`](./attack.md)
 ## Detección
 
 Ver [`detection.md`](./detection.md)
+
+---
+
+## Checklist de evidencia
+
+- [ ] Agente de `target-lin` activo
+- [ ] Salida de `nmap` y `hydra`
+- [ ] Líneas reales de `auth.log`
+- [ ] Captura de la alerta en Wazuh
+- [ ] Timeline y lecciones aprendidas
 
 ---
 

@@ -2,7 +2,7 @@
 
 > Home SOC Lab — ataque, detección, análisis, documentación. Repeat.
 
-Un entorno personal de ciberseguridad defensiva construido para practicar detección de amenazas, análisis forense y threat hunting usando herramientas reales sobre infraestructura propia. Cada escenario está documentado como write-up técnico con mapeo a MITRE ATT&CK.
+Un entorno personal de ciberseguridad defensiva construido para practicar detección de amenazas, análisis forense y threat hunting usando herramientas reales sobre infraestructura propia. Cada escenario se documenta como write-up técnico con mapeo a MITRE ATT&CK.
 
 ![Platform](https://img.shields.io/badge/Platform-Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![SIEM](https://img.shields.io/badge/SIEM-Wazuh_4.x-005571?style=flat-square&logoColor=white)
@@ -50,7 +50,7 @@ blue-team-lab/
 
 ---
 
-## Escenarios documentados
+## Escenarios
 
 | # | Escenario | MITRE TTP | Dificultad | Status |
 |---|-----------|-----------|------------|--------|

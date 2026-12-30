@@ -2,7 +2,9 @@
 
 ---
 
-## Alerta generada en Wazuh
+## Alerta esperada en Wazuh
+
+> Referencia previa a la ejecución. Se reemplazará con la evidencia real.
 
 | Campo | Valor |
 |---|---|
@@ -14,7 +16,7 @@
 
 ---
 
-## Log raw que disparó la regla
+## Ejemplo del log esperado
 
 ```
 Dec 18 10:23:45 target-lin sshd[1234]: Failed password for ubuntu from attacker-ip port 54321 ssh2
@@ -25,7 +27,7 @@ Dec 18 10:23:47 target-lin sshd[1234]: Failed password for ubuntu from attacker-
 
 ---
 
-## Regla de Wazuh que disparó
+## Regla de Wazuh que debería disparar
 
 ```xml
 <rule id="5763" level="10" frequency="8" timeframe="120">
